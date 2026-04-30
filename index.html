@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOJO VICTOR - Escuela de Karate en Trinidad</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/59172819759?text=Hola%20Dojo%20Zen%20Karate%2C%20me%20gustaría%20obtener%20más%20información" class="whatsapp-btn" target="_blank" title="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header>
+        <nav>
+            <div class="logo">DOJO <span>VICTOR</span></div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#instructor">Instructor</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#alumnos">Alumnos</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <video autoplay muted loop playsinline class="hero-video" poster="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80">
+            <source src="https://videos.pexels.com/video-files/6263394/6263394-uhd_2560_1440_30fps.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate__animated animate__fadeInDown">Disciplina, Respeto y Fuerza</h1>
+            <p class="animate__animated animate__fadeInUp">Únete a nuestra escuela de Karate y descubre tu potencial.</p>
+            <a href="#contacto" class="btn btn-hero animate__animated animate__fadeInUp">Inscríbete Ahora</a>
+        </div>
+    </section>
+
+    <section id="instructor" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Nuestro Instructor</h2>
+            <div class="instructor-card fade-in-on-scroll">
+                <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Sensei Tanaka" class="instructor-image">
+                <div class="instructor-info">
+                    <h3>YUYU RIVERO</h3>
+                    <p class="rank">Cinta Negra 6to Dan</p>
+                    <p>Con más de 20 años de experiencia en el arte del Karate-Do, el Sensei Tanaka se dedica a formar no solo atletas, sino personas íntegras a través de la disciplina marcial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE HORARIOS -->
+    <section id="horarios" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Horarios de Clases</h2>
+            <div class="schedule-tabs fade-in-on-scroll">
+                <button class="tab-btn active" data-level="niños">Niños (5-12 años)</button>
+                <button class="tab-btn" data-level="adolescentes">Adolescentes (13-17 años)</button>
+                <button class="tab-btn" data-level="adultos">Adultos (18+)</button>
+            </div>
+            <div class="schedule-grid" id="scheduleGrid">
+                <!-- Se llenará con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section id="precios" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Planes y Precios</h2>
+            <div class="pricing-grid">
+                <div class="price-card fade-in-on-scroll" style="animation-delay: 0.1s;">
+                    <i class="fas fa-clock price-icon"></i>
+                    <h3>Por Hora</h3>
+                    <p class="price">bs5</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Clase individual</li>
+                        <li><i class="fas fa-check"></i> Sin compromiso</li>
+                        <li><i class="fas fa-check"></i> Equipo básico incluido</li>
+                    </ul>
+                </div>
+                <div class="price-card fade-in-on-scroll" style="animation-delay: 0.2s;">
+                    <i class="fas fa-sun price-icon"></i>
+                    <h3>Por Día</h3>
+                    <p class="price">bs20</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Acceso a todas las clases</li>
+                        <li><i class="fas fa-check"></i> Uso de instalaciones</li>
+                        <li><i class="fas fa-check"></i> Asesoría básica</li>
+                    </ul>
+                </div>
+                <div class="price-card featured fade-in-on-scroll" style="animation-delay: 0.3s;">
+                    <i class="fas fa-calendar price-icon"></i>
+                    <h3>Semanal</h3>
+                    <p class="price">bs80</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 3 clases por semana</li>
+                        <li><i class="fas fa-check"></i> Seguimiento de progreso</li>
+                        <li><i class="fas fa-check"></i> Acceso a seminarios</li>
+                    </ul>
+                </div>
+                <div class="price-card fade-in-on-scroll" style="animation-delay: 0.4s;">
+                    <i class="fas fa-infinity price-icon"></i>
+                    <h3>Mensual</h3>
+                    <p class="price">bs250</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Clases ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Exámenes de grado</li>
+                        <li><i class="fas fa-check"></i> Uniforme de regalo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE EVENTOS Y EXÁMENES -->
+    <section id="eventos" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Próximos Eventos y Exámenes</h2>
+            <div class="events-container fade-in-on-scroll">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">15</span>
+                        <span class="month">May</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Examen de Cintas</h3>
+                        <p><i class="fas fa-clock"></i> 10:00 AM - 2:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Dojo Principal</p>
+                        <p class="event-description">Examen oficial para alumnos que buscan ascender de grado. Se evaluarán técnicas, kata y kumite.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">22</span>
+                        <span class="month">May</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Seminario Especial: Defensa Personal</h3>
+                        <p><i class="fas fa-clock"></i> 3:00 PM - 5:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Dojo Principal</p>
+                        <p class="event-description">Sesión especial impartida por el Sensei Tanaka sobre técnicas de defensa personal aplicada.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">30</span>
+                        <span class="month">May</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Torneo Amistoso Interescuelas</h3>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 5:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Polideportivo Municipal</p>
+                        <p class="event-description">Competencia amistosa donde nuestros alumnos se enfrentarán a otras escuelas de karate de la región.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="alumnos" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Nuestros Alumnos</h2>
+            <div class="search-bar fade-in-on-scroll">
+                <input type="text" id="studentSearch" placeholder="Buscar alumno por nombre...">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="table-container fade-in-on-scroll">
+                <table id="studentTable">
+                    <thead>
+                        <tr>
+                            <th>Nombre Completo</th>
+                            <th>Grado / Cinta</th>
+                            <th>Fecha de Ingreso</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentList">
+                        <!-- Se llenará con JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE TESTIMONIOS -->
+    <section id="testimonios" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Testimonios de Nuestros Alumnos</h2>
+            <div class="testimonials-carousel fade-in-on-scroll">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"El Sensei Tanaka ha transformado la vida de mi hijo. No solo ha mejorado su disciplina, sino también su confianza. ¡Recomiendo Dojo Zen a todos!"</p>
+                    <p class="testimonial-author">- María García, Madre de Alumno</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Después de 2 años entrenando aquí, he alcanzado la cinta marrón. El ambiente es increíble y todos nos apoyamos mutuamente. ¡Gracias Dojo Zen!"</p>
+                    <p class="testimonial-author">- Carlos Rodríguez, Alumno Avanzado</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Como adulto, pensé que era tarde para aprender karate. Aquí me demostraron que nunca es tarde. ¡Excelentes instructores y un dojo muy acogedor!"</p>
+                    <p class="testimonial-author">- Juan Pérez, Alumno Adulto</p>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn prev" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE BLOG -->
+    <section id="blog" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Blog: Filosofía y Técnicas</h2>
+            <div class="blog-grid fade-in-on-scroll">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="cintas-karate.webp" alt="Significado de las cintas">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">15 de Mayo, 2026</span>
+                        <h3>El Significado de los Colores de las Cintas</h3>
+                        <p>Cada color de cinta en el karate representa un nivel de maestría y un viaje personal. Descubre el significado profundo detrás de cada grado...</p>
+                        <a href="#" class="read-more">Leer más →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="respeto-karateka.jpg" alt="Filosofía del Karate">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">10 de Mayo, 2026</span>
+                        <h3>Los 5 Principios del Karate-Do</h3>
+                        <p>Más allá de las técnicas de combate, el karate es una filosofía de vida. Conoce los cinco principios fundamentales que guían nuestra práctica...</p>
+                        <a href="#" class="read-more">Leer más →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Nutrición para atletas">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">5 de Mayo, 2026</span>
+                        <h3>Nutrición y Entrenamiento: La Fórmula Ganadora</h3>
+                        <p>¿Sabías que la nutrición es tan importante como el entrenamiento? Aprende cómo alimentarte correctamente para maximizar tu rendimiento en el karate...</p>
+                        <a href="#" class="read-more">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE UBICACIÓN -->
+    <section id="ubicacion" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Nuestra Ubicación</h2>
+            <div class="location-container fade-in-on-scroll">
+                <div class="location-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> Dónde Nos Encontramos</h3>
+                    <p><strong>Escuela:</strong> DOJO VICTOR</p>
+                    <p><strong>Ciudad:</strong> Trinidad</p>
+                    <p><strong>Barrio:</strong> Las Palmas</p>
+                    <p><strong>Departamento:</strong> Beni, Bolivia</p>
+                    <div class="contact-info-box">
+                        <p><i class="fas fa-phone"></i> <strong>Teléfono:</strong> +591 72819759</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> info@dojovictorkarate.com</p>
+                        <p><i class="fas fa-clock"></i> <strong>Horario de Atención:</strong> Lunes a Viernes 3:00 PM - 8:30 PM</p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.7483859999997!2d-64.9!3d-14.41!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93f1e6e6e6e6e6e7%3A0x0!2sLas%20Palmas%2C%20Trinidad%2C%20Beni!5e0!3m2!1ses!2sbo!4v1234567890" width="100%" height="400" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title fade-in-on-scroll">Contáctanos</h2>
+            <form id="contactForm" class="contact-form fade-in-on-scroll">
+                <input type="text" placeholder="Nombre Completo" required>
+                <input type="email" placeholder="Correo Electrónico" required>
+                <textarea placeholder="Tu mensaje o consulta" rows="5" required></textarea>
+                <button type="submit" class="btn btn-contact">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DOJO VICTOR Karate. Trinidad, Beni - Bolivia. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
